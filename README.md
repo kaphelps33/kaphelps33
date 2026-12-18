@@ -15,15 +15,20 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 ## About Me
-I am a computer science major and a pre-medical student—kind of a weird combination.
-- 🔭 I’m currently working on finishing my senior year, studying for my MCAT, and getting in volunteer and research hours.
-- 🌱 I’m currently learning web development in school, and biochemistry on the side.
+I am a computer science graduate...
+- 🔭 currently working on [House Keeper](https://github.com/kaphelps33/house-keeper)
+- 🌱 currently refreshing all of the skills that have gotten a bit rusty since my school days.
  
-## Projects
+## Projects I Am Proud Of
+[House Keeper](https://github.com/kaphelps33/house-keeper)
+
+**Currently working on this!** An inventory app for the entire household stripped down to necessities. Written in TypeScript using React and Express.
+
+[BGE](https://github.com/kaphelps33/BGE)
+
+A pharmaceutical harm-reduction tool that lets users track their medications and learn about them. Written in Python using Flask.
+
+
 [Planify](https://github.com/kaphelps33/Planify)
 
-This project allows students to plan their schedules and ensure that they can comfortably walk between classes.
-
-## Goals and Objectives
-- **Short-term:** Finish out my senior year on a high note and get a 515+ on my MCAT!
-- **Long-term:** Attend Duke for medical school and help the world be a better place!
+This project allows students to plan their schedules and ensure that they can comfortably walk between classes. Written in Python using Flask.
